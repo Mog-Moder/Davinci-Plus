@@ -63,7 +63,7 @@ Of course I soon found out the reason they where dumping them, so I decided to s
 **Contribution:**
 
 Feel free to contribute useful features, ports to different printers, and patches.
-The original firmware files are available from [this HiDrive share](https://my.hidrive.com/share/j8ee51tz13#$/), *thanks modfreakz from soliforum*, or [from the repository](https://github.com/Mog-Moder/Davinci-Plus/tree/main/original_firmware/)
+The original firmware files are available from [this HiDrive share](https://my.hidrive.com/share/j8ee51tz13#$/), *thanks modfreakz from soliforum*, or [from the repository](https://github.com/Mog-Moder/Davinci-Plus/tree/main/Original_Firmware/)
 
 
 **Disclaimer:**
