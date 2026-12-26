@@ -60,9 +60,11 @@ Of course I soon found out the reason they where dumping them, so I decided to s
 * Upgrade your printer's extruder using an "all-metal CNC'd extruder gear replacement for ender-3", make sure to set 'motor dir > Extruder <rev>' if doing so
 
 
-I'd love to see what the community has made with this, and feel free to contribute to the project for new features, or fixing bugs!
+**Contribution:**
 
-Feel free to sponsor me in any way, I only used AI in this project because I was in a rush to complete it!
+Feel free to contribute useful features, ports to different printers, and patches.
+The original firmware files are available from [this HiDrive share](https://my.hidrive.com/share/j8ee51tz13#$/), *thanks modfreakz from soliforum*, or [from the repository](https://github.com/Mog-Moder/Davinci-Plus/tree/main/original_firmware/)
+
 
 **Disclaimer:**
 
