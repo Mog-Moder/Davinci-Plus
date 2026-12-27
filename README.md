@@ -4,10 +4,10 @@
 
 **A quick overview of why I decided to take on this project:**
 
-When XYZprinting made the Davinci Jr. line-up, they wanted to make an affordable, easy-to-use gateway into the world of 3D printing for children and adults alike, which I can get behind, but what they did to get there, especially in the cost cutting department was a little bit... greedy.
-They locked down filament so you had to use their expensive (and awful quality) filament, which was a pain, but at least you could buy filament, right...
+When XYZprinting made the Davinci Jr. line-up, they wanted to make an affordable, easy-to-use gateway into the world of 3D printing for children and adults alike, which I can get behind, but what they did to get there, especially in the cost cutting department was in my opinion, a little bit... greedy.
+They locked down filament so you had to use their filament, which was a pain, but at least you could buy filament, right...
 Well, On July 1st 2023, XYZprinting announced it's exit from the 3D-printer business and the closure of it's online shop, and By September 15th 2023 they had planned to end sales of printer units,
-so that's it, they would quickly launch a update to open up these printers, no, they didn't, leaving all there 3D printer customers with useless, expensive paperweights, other printers, such as the Davinci 1 had already been hacked at this point, running modified Repetier firmware, but their other less-bought printers suffered this fate.
+so that's it, they would quickly launch a update to open up these printers, no, they didn't, leaving all there 3D printer customers with In my opinion, useless, expensive paperweights, other printers such as the Davinci 1 had already been hacked at this point running modified Repetier firmware, but their other less-bought printers suffered this fate.
 This brings us to 2026, when I asked the DT department of my secondary school if they had any old machines that they would be willing to give away, and they did, giving me 2 Davinci Jr. 1.0's and 1 Davinci Jr. 1.0 Pro.
 Of course I soon found out the reason they where dumping them, so I decided to solve it with my own custom firmware.
 
